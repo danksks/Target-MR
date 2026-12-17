@@ -1,0 +1,73 @@
+# Unity cache and generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# Visual Studio / VS Code generated files
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+.vscode/
+.vsconfig
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Android builds
+*.apk
+*.aab
+/project_dump.txt
+
+# Unity Android CMake intermediates
+/.utmp/
+
+# Local caches and credentials
+/.cache/
+/.gradle/
+/.gradle-user-home/
+/artifacts/
+local.properties
+keystore.properties
+.env
+.env.*
+!.env.example
+!.env.sample
+*.keystore
+*.jks
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Local delivery and editor artifacts
+/[Rr]ecordings/
+/[Ss]creenshots/
+/[Tt]est[Rr]esults/
+/[Ll]ocal[Hh]istory/
+*.log
+*.hprof
+*.mobileprovision
+*.provisionprofile
+*.ppk
+*.ovpn
